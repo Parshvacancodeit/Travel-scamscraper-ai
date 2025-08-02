@@ -1,0 +1,6 @@
+pandas
+praw
+nltk
+transformers
+streamlit
+python-dotenv
